@@ -2,5 +2,5 @@ git init
 git add .
 git commit -m "Add Library Management System Python project"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/Python_Project_Bandam_Nagendrababu.git
+git remote add origin https://github.com/nagendrababu-bandam/Library_Management_System.git
 git push -u origin main
